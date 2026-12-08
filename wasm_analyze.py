@@ -1,7 +1,7 @@
 """WASM module analyzer — sections, functions, imports, exports, strings.
 
 Parses WebAssembly binary format to extract structure without needing
-a full runtime. Useful for RE of DataDome, Incapsula, and other anti-bot
+a full runtime. Useful for inspecting third-party
 WASM modules.
 
 Usage:

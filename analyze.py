@@ -1,4 +1,4 @@
-"""Binary RE Toolkit — unified CLI for app-recon and Claude Code.
+"""Binary RE Toolkit — unified CLI, designed to be driven by LLM agents such as Claude Code.
 
 Algorithms extracted from Rizin (xref engine, entropy, call graph) and
 Ghidra (function boundary detection, P-code concepts). Rewritten as
@@ -42,7 +42,7 @@ Examples:
     python analyze.py functions app.exe --json
     python analyze.py callgraph app.exe --root 0x140001000 --depth 3
     python analyze.py go bot.exe --json
-    python analyze.py wasm datadome.wasm --json
+    python analyze.py wasm module.wasm --json
     python analyze.py full app.exe --json
 """
 

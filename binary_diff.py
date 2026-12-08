@@ -1,7 +1,6 @@
 """Binary diff — compare two versions of the same app.
 
-Ported from antibot-decoder's px-diff.js pattern. Instead of diffing
-anti-bot payloads, this diffs binary analysis results: new/removed
+Diffs binary analysis results: new/removed
 strings, imports, exports, functions. Severity classification for
 each change.
 

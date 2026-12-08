@@ -1,6 +1,6 @@
 # App RE Toolkit
 
-Static reverse engineering toolkit for desktop applications. Pure Python, JSON output, optimized for LLM agents (Claude Code, app-recon).
+Static reverse engineering toolkit for desktop applications. Pure Python, JSON output, optimized for LLM agents such as Claude Code.
 
 ## What It Does
 
@@ -36,7 +36,7 @@ python analyze.py <command> <target> [--json]
 pip install -r requirements.txt
 ```
 
-3 dependencies: `capstone`, `pefile`, `wasm-tob`
+2 dependencies: `capstone`, `pefile`
 
 ## Examples
 
